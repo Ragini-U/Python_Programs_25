@@ -1,0 +1,9 @@
+x=int(input("Enter first number:"))
+y=int(input("Enter second number:"))
+print("Before swapping, value of x=",x)
+print("Before swapping, value of y=",y)
+z=x
+x=y
+y=z
+print("After swapping, value of x=",x)
+print("After swapping, value of y=",y)

@@ -1,0 +1,16 @@
+a=10
+b=2
+a+=b
+print("Value of a  =",a)
+a-=b
+print("Value of a  =",a)
+a*=b
+print("Value of a  =",a)
+a/=b
+print("Value of a  =",a)
+a//=b
+print("Value of a  =",a)
+a**=b
+print("Value of a  =",a)
+a%=b
+print("Value of a  =",a)

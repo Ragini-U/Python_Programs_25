@@ -1,0 +1,7 @@
+print("------------String Comparison Functions in Python-------------")
+str=input("Enter a String: ")
+print("Using isupper() method",str.isupper())
+print("Using islower() method",str.islower())
+print("Using isalpha() method",str.isalpha())
+print("Using isalnum() method",str.isalnum())
+print("Using isnumeric() method",str.isnumeric())
